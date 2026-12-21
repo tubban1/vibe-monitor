@@ -1,3 +1,5 @@
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tubban1-vibe-monitor-5563f84b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tubban1-vibe-monitor-5563f84b)
+
 # Vibe Monitor
 
 [![AllMCPs listing](https://allmcps.com/api/badge/vibe-monitor)](https://allmcps.com/mcp/vibe-monitor?verify=28ea83f4-389c-4670-a934-3f0202997d1a)
